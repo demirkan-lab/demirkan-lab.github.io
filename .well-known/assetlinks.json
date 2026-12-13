@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.sinavkalip.pro",
+    "sha256_cert_fingerprints": ["3A:34:C2:AD:FB:40:F2:D8:22:7A:3F:C3:99:57:1D:1E:87:64:D5:EF:BF:3E:2C:B1:EC:CB:DE:2A:97:27:D8:33"]
+  }
+}]
